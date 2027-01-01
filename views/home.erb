@@ -1,4 +1,48 @@
-<% content_for(:title) { "My Wish Sky — Send a wish into the night" } %>
-<section class="hero"><div class="eyebrow">A new year, a thousand wishes</div><h1>My Wish Sky</h1><p class="lead">Write a wish on a paper lantern. Watch it drift into the night. Keep every beautiful word safe until your chosen moment.</p><div class="actions"><a class="btn" href="#create">Make my sky</a><a class="btn secondary" href="#open">Open with my code</a></div></section>
-<section class="panel" id="create"><h2>Make your own sky 🏮</h2><p class="muted">Choose when your wishes should unlock. Save your secret code somewhere safe.</p><form action="/skies" method="post"><label for="owner_name">Your name</label><input id="owner_name" name="owner_name" maxlength="40" required autocomplete="name" placeholder="Your name"><label for="unlock_at">Unlock wishes at</label><input id="unlock_at" name="unlock_at" type="datetime-local" required><p class="hint">The date is checked by the server, not just the countdown on this page.</p><div class="form-end"><button type="submit">Create my sky ✨</button></div></form></section>
-<section class="panel" id="open"><h2>Already have a sky?</h2><form action="/unlock" method="post"><label for="share_id">Your sky ID</label><input id="share_id" name="share_id" required placeholder="Paste the ID from your private link"><label for="secret_code">Secret code</label><input id="secret_code" name="secret_code" required minlength="10" maxlength="40" autocomplete="off" placeholder="Your private code"><div class="form-end"><button type="submit">Open my sky</button></div></form><p class="hint">Your sky ID is the final part of your share link.</p></section>
+
+<section class="hero">
+  <div class="eyebrow">A new year, a thousand wishes</div>
+  <h1>My Wish Sky</h1>
+  <p class="lead">
+    Write a wish on a paper lantern. Watch it drift into the night.
+    Keep every beautiful word safe until your chosen moment.
+  </p>
+  <div class="actions">
+    <a class="btn" href="#create">Make my sky</a>
+    <a class="btn secondary" href="#open">Open with my code</a>
+  </div>
+</section>
+
+<section class="panel" id="create">
+  <h2>Make your own sky 🏮</h2>
+  <p class="muted">
+    Choose when your wishes should unlock. Save your secret code somewhere safe.
+  </p>
+  <form action="/skies" method="post">
+    <label for="owner_name">Your name</label>
+    <input id="owner_name" name="owner_name" maxlength="40" required autocomplete="name" placeholder="Your name">
+
+    <label for="unlock_at">Unlock wishes at</label>
+    <input id="unlock_at" name="unlock_at" type="datetime-local" required>
+
+    <p class="hint">The date is checked by the server, not just the countdown on this page.</p>
+    <div class="form-end">
+      <button type="submit">Create my sky ✨</button>
+    </div>
+  </form>
+</section>
+
+<section class="panel" id="open">
+  <h2>Already have a sky?</h2>
+  <form action="/unlock" method="post">
+    <label for="share_id">Your sky ID</label>
+    <input id="share_id" name="share_id" required placeholder="Paste the ID from your private link">
+
+    <label for="secret_code">Secret code</label>
+    <input id="secret_code" name="secret_code" required minlength="10" maxlength="40" autocomplete="off" placeholder="Your private code">
+
+    <div class="form-end">
+      <button type="submit">Open my sky</button>
+    </div>
+  </form>
+  <p class="hint">Your sky ID is the final part of your share link.</p>
+</section>

@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: my-wish-sky
+    runtime: ruby
+    plan: free
+    buildCommand: bundle install
+    startCommand: bundle exec rackup -p $PORT -o 0.0.0.0
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true

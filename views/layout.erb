@@ -1,3 +1,27 @@
+
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080e25"><title>My Wish Sky</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
-<body><div class="sky" aria-hidden="true"></div><main class="wrap"><header class="top"><a class="brand" href="/">✦ MY WISH SKY</a><span class="muted">A little light, a lot of hope.</span></header><%= yield %><footer class="footer">Made of wishes and starlight · My Wish Sky</footer></main></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080e25">
+  <title>My Wish Sky</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <div class="sky" aria-hidden="true"></div>
+  <main class="wrap">
+    <header class="top">
+      <a class="brand" href="/">✦ MY WISH SKY</a>
+      <span class="muted">A little light, a lot of hope.</span>
+    </header>
+
+    <%= yield %>
+
+    <footer class="footer">
+      Made of wishes and starlight · My Wish Sky
+    </footer>
+  </main>
+</body>
+</html>
